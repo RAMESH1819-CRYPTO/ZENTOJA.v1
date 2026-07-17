@@ -1,0 +1,133 @@
+/* ==========================================
+   ZENTOJA SOS Page
+========================================== */
+
+.sos-card{
+    background:linear-gradient(135deg,#ef4444,#b91c1c);
+    color:#fff;
+    border-radius:20px;
+    padding:50px 30px;
+    text-align:center;
+    box-shadow:0 15px 35px rgba(239,68,68,.25);
+    margin-bottom:30px;
+}
+
+.sos-card i{
+    font-size:90px;
+    margin-bottom:20px;
+    animation:pulse 1.5s infinite;
+}
+
+.sos-card h2{
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+.sos-card p{
+    max-width:600px;
+    margin:0 auto 30px;
+    line-height:1.8;
+    font-size:17px;
+}
+
+#sosBtn{
+    background:#fff;
+    color:#ef4444;
+    border:none;
+    padding:20px 50px;
+    font-size:22px;
+    font-weight:800;
+    border-radius:50px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#sosBtn:hover{
+    transform:scale(1.05);
+}
+
+.contacts{
+    background:#fff;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 10px 25px rgba(0,0,0,.05);
+}
+
+.contacts h2{
+    margin-bottom:25px;
+}
+
+.contact{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 0;
+    border-bottom:1px solid #e5e7eb;
+}
+
+.contact:last-child{
+    border-bottom:none;
+}
+
+.contact span{
+    font-size:17px;
+    font-weight:600;
+}
+
+.contact button{
+    background:#4f46e5;
+    color:#fff;
+    border:none;
+    padding:10px 20px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.contact button:hover{
+    background:#4338ca;
+}
+
+@keyframes pulse{
+
+    0%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.1);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+
+}
+
+@media(max-width:768px){
+
+    .sos-card{
+        padding:35px 20px;
+    }
+
+    .sos-card h2{
+        font-size:30px;
+    }
+
+    #sosBtn{
+        width:100%;
+        font-size:18px;
+        padding:18px;
+    }
+
+    .contact{
+        flex-direction:column;
+        gap:15px;
+        align-items:flex-start;
+    }
+
+    .contact button{
+        width:100%;
+    }
+
+}

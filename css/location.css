@@ -1,0 +1,91 @@
+.map-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    margin-bottom:30px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.05);
+
+}
+
+#mapPlaceholder{
+
+    height:400px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border:3px dashed #d1d5db;
+
+    border-radius:15px;
+
+    text-align:center;
+
+}
+
+#mapPlaceholder i{
+
+    font-size:70px;
+
+    color:#4f46e5;
+
+    margin-bottom:20px;
+
+}
+
+.members{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.05);
+
+    margin-bottom:30px;
+
+}
+
+.member{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    padding:18px 0;
+
+    border-bottom:1px solid #eee;
+
+}
+
+.member:last-child{
+
+    border:none;
+
+}
+
+.online{
+
+    color:green;
+
+    font-weight:700;
+
+}
+
+.offline{
+
+    color:red;
+
+    font-weight:700;
+
+}

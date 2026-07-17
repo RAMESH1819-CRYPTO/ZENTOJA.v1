@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Create Account | ZENTOJA</title>
+
+    <link rel="stylesheet" href="css/auth.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Left Panel -->
+
+    <div class="left-panel">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-shield-heart"></i>
+
+            <h2>ZENTOJA</h2>
+
+        </div>
+
+        <h1>Create Your Account</h1>
+
+        <p>
+
+            Join ZENTOJA and keep your family connected with
+            AI-powered protection, live location and instant SOS.
+
+        </p>
+
+        <div class="features">
+
+            <div>
+                <i class="fa-solid fa-users"></i>
+                Family Management
+            </div>
+
+            <div>
+                <i class="fa-solid fa-location-dot"></i>
+                Live Tracking
+            </div>
+
+            <div>
+                <i class="fa-solid fa-shield-heart"></i>
+                Safe & Secure
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Right Panel -->
+
+    <div class="right-panel">
+
+        <!-- Back -->
+
+        <a href="index.html" class="back-btn">
+
+            <i class="fa-solid fa-arrow-left"></i>
+
+            Back to Home
+
+        </a>
+
+        <form id="registerForm">
+
+            <h2>Create Account</h2>
+
+            <p class="subtitle">
+
+                Start protecting your family today
+
+            </p>
+
+            <!-- Name -->
+
+            <div class="input-group">
+
+                <label>Full Name</label>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-user"></i>
+
+                    <input
+                    id="fullname"
+                    type="text"
+                    placeholder="Enter full name"
+                    required>
+
+                </div>
+
+            </div>
+
+            <!-- Email -->
+
+            <div class="input-group">
+
+                <label>Email</label>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <input
+                    id="email"
+                    type="email"
+                    placeholder="Enter email"
+                    required>
+
+                </div>
+
+            </div>
+
+            <!-- Phone -->
+
+            <div class="input-group">
+
+                <label>Phone Number</label>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    <input
+                    id="phone"
+                    type="tel"
+                    placeholder="Enter phone number"
+                    required>
+
+                </div>
+
+            </div>
+
+            <!-- Password -->
+
+            <div class="input-group">
+
+                <label>Password</label>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-lock"></i>
+
+                    <input
+                    id="password"
+                    type="password"
+                    placeholder="Create password"
+                    required>
+
+                    <i
+                    id="togglePassword"
+                    class="fa-solid fa-eye toggle-password"></i>
+
+                </div>
+
+            </div>
+
+            <!-- Confirm Password -->
+
+            <div class="input-group">
+
+                <label>Confirm Password</label>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-lock"></i>
+
+                    <input
+                    id="confirmPassword"
+                    type="password"
+                    placeholder="Confirm password"
+                    required>
+
+                    <i
+                    id="toggleConfirmPassword"
+                    class="fa-solid fa-eye toggle-password"></i>
+
+                </div>
+
+            </div>
+
+            <!-- Terms -->
+
+            <div class="options">
+
+                <label>
+
+                    <input type="checkbox" id="terms">
+
+                    I agree to the Terms & Conditions
+
+                </label>
+
+            </div>
+
+            <!-- Register -->
+
+            <button
+            type="submit"
+            class="primary-btn">
+
+                Create Account
+
+            </button>
+
+            <!-- Google -->
+
+            <button
+            type="button"
+            id="googleBtn"
+            class="google-btn">
+
+                <i class="fab fa-google"></i>
+
+                Continue with Google
+
+            </button>
+
+            <div class="divider">
+
+                OR
+
+            </div>
+
+            <p class="register-text">
+
+                Already have an account?
+
+                <a href="login.html">
+
+                    Login
+
+                </a>
+
+            </p>
+
+        </form>
+
+    </div>
+
+</div>
+
+<script src="js/register.js"></script>
+
+</body>
+
+</html>

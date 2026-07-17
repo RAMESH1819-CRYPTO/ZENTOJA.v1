@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ZENTOJA Dashboard</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-shield-heart"></i>
+
+            <h2>ZENTOJA</h2>
+
+        </div>
+
+        <nav>
+
+            <a class="active" href="dashboard.html">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </a>
+
+            <a href="family.html">
+                <i class="fa-solid fa-users"></i>
+                Family
+            </a>
+
+            <a href="location.html">
+                <i class="fa-solid fa-location-dot"></i>
+                Live Location
+            </a>
+
+            <a href="sos.html">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                SOS
+            </a>
+
+            <a href="ai.html">
+                <i class="fa-solid fa-robot"></i>
+                AI Assistant
+            </a>
+
+            <a href="profile.html">
+                <i class="fa-solid fa-user"></i>
+                Profile
+            </a>
+
+            <a href="settings.html">
+                <i class="fa-solid fa-gear"></i>
+                Settings
+            </a>
+
+        </nav>
+
+        <button id="logoutBtn" class="logout">
+
+            <i class="fa-solid fa-right-from-bracket"></i>
+
+            Logout
+
+        </button>
+
+    </aside>
+
+    <!-- Main -->
+
+    <main class="main-content">
+
+        <!-- Header -->
+
+        <header>
+
+            <button id="menuBtn" class="menu-btn">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+            <div>
+
+                <h1>Dashboard</h1>
+
+                <p>Welcome back to ZENTOJA</p>
+
+            </div>
+
+            <div class="header-right">
+
+                <button class="icon-btn">
+
+                    <i class="fa-solid fa-bell"></i>
+
+                </button>
+
+                <button class="icon-btn">
+
+                    <i class="fa-solid fa-user"></i>
+
+                </button>
+
+            </div>
+
+        </header>
+
+        <!-- Welcome Card -->
+
+        <section class="welcome-card">
+
+            <div>
+
+                <h2>Welcome 👋</h2>
+
+                <p>
+
+                    Your family safety overview is shown below.
+
+                </p>
+
+            </div>
+
+            <button onclick="location.href='family.html'">
+
+                View Family
+
+            </button>
+
+        </section>
+
+        <!-- Statistics -->
+
+        <section class="stats">
+
+            <div class="card">
+
+                <i class="fa-solid fa-users"></i>
+
+                <h3>Family Members</h3>
+
+                <h1>5</h1>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-location-dot"></i>
+
+                <h3>Live Tracking</h3>
+
+                <h1>ON</h1>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-triangle-exclamation"></i>
+
+                <h3>SOS Status</h3>
+
+                <h1>Ready</h1>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-robot"></i>
+
+                <h3>AI Assistant</h3>
+
+                <h1>Active</h1>
+
+            </div>
+
+        </section>
+
+        <!-- Quick Actions -->
+
+        <section class="actions">
+
+            <button onclick="location.href='family.html'">
+
+                <i class="fa-solid fa-users"></i>
+
+                Family
+
+            </button>
+
+            <button onclick="location.href='location.html'">
+
+                <i class="fa-solid fa-location-dot"></i>
+
+                Live Location
+
+            </button>
+
+            <button onclick="location.href='sos.html'">
+
+                <i class="fa-solid fa-triangle-exclamation"></i>
+
+                SOS
+
+            </button>
+
+            <button onclick="location.href='ai.html'">
+
+                <i class="fa-solid fa-robot"></i>
+
+                AI Assistant
+
+            </button>
+
+        </section>
+
+        <!-- Recent Activity -->
+
+        <section class="activity">
+
+            <h2>Recent Activity</h2>
+
+            <ul>
+
+                <li>✔ All family members are safe.</li>
+
+                <li>✔ Live tracking updated 2 minutes ago.</li>
+
+                <li>✔ AI Assistant has no alerts.</li>
+
+                <li>✔ SOS system is ready.</li>
+
+            </ul>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+
+</html>

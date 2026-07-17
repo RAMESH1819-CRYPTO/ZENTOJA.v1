@@ -1,0 +1,94 @@
+/* ==========================================
+   ZENTOJA SOS Page
+========================================== */
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const sosBtn = document.getElementById("sosBtn");
+    const callButtons = document.querySelectorAll(".contact button");
+
+    let countdownRunning = false;
+
+    // ==========================
+    // SOS Button
+    // ==========================
+
+    sosBtn.addEventListener("click", () => {
+
+        if (countdownRunning) return;
+
+        const confirmSOS = confirm(
+            "Are you sure you want to send an Emergency SOS?"
+        );
+
+        if (!confirmSOS) return;
+
+        countdownRunning = true;
+
+        let seconds = 5;
+
+        sosBtn.disabled = true;
+
+        sosBtn.innerHTML = `🚨 Sending in ${seconds}s`;
+
+        const timer = setInterval(() => {
+
+            seconds--;
+
+            if (seconds > 0) {
+
+                sosBtn.innerHTML = `🚨 Sending in ${seconds}s`;
+
+            } else {
+
+                clearInterval(timer);
+
+                sosBtn.innerHTML = "✅ SOS SENT";
+
+                sosBtn.style.background = "#22c55e";
+                sosBtn.style.color = "#fff";
+
+                alert(
+`Emergency SOS Sent!
+
+✔ Family members notified
+✔ Emergency contacts alerted
+✔ Live location shared
+
+(Firebase integration coming soon.)`
+                );
+
+                setTimeout(() => {
+
+                    sosBtn.disabled = false;
+                    countdownRunning = false;
+
+                    sosBtn.innerHTML = "🚨 SEND SOS";
+                    sosBtn.style.background = "#fff";
+                    sosBtn.style.color = "#ef4444";
+
+                },3000);
+
+            }
+
+        },1000);
+
+    });
+
+    // ==========================
+    // Emergency Call Buttons
+    // ==========================
+
+    callButtons.forEach(button => {
+
+        button.addEventListener("click", () => {
+
+            const contactName = button.parentElement.querySelector("span").innerText;
+
+            alert(`Calling ${contactName}...\n\n(Phone integration will be added later.)`);
+
+        });
+
+    });
+
+});

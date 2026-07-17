@@ -1,0 +1,88 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:"Plus Jakarta Sans",sans-serif;
+background:#f5f7fb;
+}
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:50px;
+display:grid;
+grid-template-columns:320px 1fr;
+gap:30px;
+}
+
+.profile-card,
+.settings-card{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.avatar{
+width:120px;
+height:120px;
+background:#eef2ff;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:50px;
+margin:auto;
+margin-bottom:20px;
+color:#6366f1;
+}
+
+.profile-card{
+text-align:center;
+}
+
+.profile-card h2{
+margin-bottom:10px;
+}
+
+.profile-card p{
+color:#6b7280;
+margin-bottom:25px;
+}
+
+.profile-card button{
+padding:14px 28px;
+border:none;
+background:#6366f1;
+color:white;
+border-radius:10px;
+cursor:pointer;
+}
+
+.settings-card h2{
+margin-bottom:25px;
+}
+
+.setting{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 0;
+border-bottom:1px solid #eee;
+}
+
+.setting:last-child{
+border:none;
+}
+
+@media(max-width:768px){
+
+.container{
+grid-template-columns:1fr;
+padding:20px;
+}
+
+}

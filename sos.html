@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency SOS | ZENTOJA</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/sos.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="logo">
+            <i class="fa-solid fa-shield-heart"></i>
+            <h2>ZENTOJA</h2>
+        </div>
+
+        <nav>
+
+            <a href="dashboard.html">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </a>
+
+            <a href="family.html">
+                <i class="fa-solid fa-users"></i>
+                Family
+            </a>
+
+            <a href="location.html">
+                <i class="fa-solid fa-location-dot"></i>
+                Live Location
+            </a>
+
+            <a class="active" href="sos.html">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                SOS
+            </a>
+
+            <a href="ai.html">
+                <i class="fa-solid fa-robot"></i>
+                AI Assistant
+            </a>
+
+            <a href="profile.html">
+                <i class="fa-solid fa-user"></i>
+                Profile
+            </a>
+
+            <a href="settings.html">
+                <i class="fa-solid fa-gear"></i>
+                Settings
+            </a>
+
+        </nav>
+
+        <button class="logout" id="logoutBtn">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            Logout
+        </button>
+
+    </aside>
+
+    <!-- Main -->
+
+    <main class="main-content">
+
+        <header>
+
+            <button class="menu-btn" id="menuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <div>
+                <h1>Emergency SOS</h1>
+                <p>Send an emergency alert to your trusted contacts.</p>
+            </div>
+
+            <div class="header-right">
+
+                <button class="icon-btn" onclick="location.href='dashboard.html'">
+                    <i class="fa-solid fa-house"></i>
+                </button>
+
+                <button class="icon-btn" onclick="history.back()">
+                    <i class="fa-solid fa-arrow-left"></i>
+                </button>
+
+            </div>
+
+        </header>
+
+        <!-- SOS Card -->
+
+        <section class="sos-card">
+
+            <i class="fa-solid fa-triangle-exclamation"></i>
+
+            <h2>Emergency SOS</h2>
+
+            <p>
+                Press the button below only in an emergency.
+                Your trusted family members will be notified.
+            </p>
+
+            <button id="sosBtn">
+                🚨 SEND SOS
+            </button>
+
+        </section>
+
+        <!-- Emergency Contacts -->
+
+        <section class="contacts">
+
+            <h2>Emergency Contacts</h2>
+
+            <div class="contact">
+                <span>👨 John Doe</span>
+                <button>Call</button>
+            </div>
+
+            <div class="contact">
+                <span>👩 Jane Doe</span>
+                <button>Call</button>
+            </div>
+
+            <div class="contact">
+                <span>🚓 Police</span>
+                <button>Call</button>
+            </div>
+
+            <div class="contact">
+                <span>🚑 Ambulance</span>
+                <button>Call</button>
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+<script src="js/sos.js"></script>
+
+</body>
+</html>

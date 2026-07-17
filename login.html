@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | ZENTOJA</title>
+
+    <link rel="stylesheet" href="css/auth.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Left Side -->
+
+    <div class="left-panel">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-shield-heart"></i>
+
+            <h2>ZENTOJA</h2>
+
+        </div>
+
+        <h1>
+            Welcome Back!
+        </h1>
+
+        <p>
+
+            Login to continue protecting your family with
+            live tracking, SOS alerts and AI assistance.
+
+        </p>
+
+        <div class="features">
+
+            <div>
+                <i class="fa-solid fa-location-dot"></i>
+                Live Location
+            </div>
+
+            <div>
+                <i class="fa-solid fa-bell"></i>
+                Instant SOS
+            </div>
+
+            <div>
+                <i class="fa-solid fa-robot"></i>
+                AI Assistant
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Right Side -->
+
+    <div class="right-panel">
+
+        <!-- Back -->
+
+        <a href="index.html" class="back-btn">
+
+            <i class="fa-solid fa-arrow-left"></i>
+
+            Back to Home
+
+        </a>
+
+        <form id="loginForm">
+
+            <h2>Sign In</h2>
+
+            <p class="subtitle">
+
+                Welcome back to ZENTOJA
+
+            </p>
+
+            <!-- Email -->
+
+            <div class="input-group">
+
+                <label>Email</label>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <input
+                    id="email"
+                    type="email"
+                    placeholder="Enter your email"
+                    required>
+
+                </div>
+
+            </div>
+
+            <!-- Password -->
+
+            <div class="input-group">
+
+                <label>Password</label>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-lock"></i>
+
+                    <input
+                    id="password"
+                    type="password"
+                    placeholder="Enter password"
+                    required>
+
+                    <i
+                    id="togglePassword"
+                    class="fa-solid fa-eye toggle-password"></i>
+
+                </div>
+
+            </div>
+
+            <!-- Options -->
+
+            <div class="options">
+
+                <label>
+
+                    <input type="checkbox">
+
+                    Remember Me
+
+                </label>
+
+               <a href="forgot-password.html">Forgot Password?</a>
+            </div>
+
+            <!-- Login -->
+
+            <button
+            type="submit"
+            class="primary-btn">
+
+                Login
+
+            </button>
+
+            <!-- Google -->
+
+            <button
+            type="button"
+            id="googleBtn"
+            class="google-btn">
+
+                <i class="fab fa-google"></i>
+
+                Continue with Google
+
+            </button>
+
+            <div class="divider">
+
+                OR
+
+            </div>
+
+            <p class="register-text">
+
+                Don't have an account?
+
+                <a href="register.html">
+
+                    Register
+
+                </a>
+
+            </p>
+
+        </form>
+
+    </div>
+
+</div>
+
+<script src="js/auth.js"></script>
+
+</body>
+
+</html>
